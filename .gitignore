@@ -1,0 +1,33 @@
+# Dossiers de build et compilation
+target/
+build/
+out/
+bin/
+
+# Fichiers de configuration VS Code
+.vscode/
+
+# Scripts d'exécution
+run.sh
+
+# Documentation
+README.md
+RESUME.md
+
+# Fichiers de configuration Maven
+pom.xml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.class
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws 
